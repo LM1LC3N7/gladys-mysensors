@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -37,5 +39,6 @@ the notes of the version's GitHub Release.
 - Refused MQTT credentials: next tries spaced (15 min to 24 h), across
   restarts; new credentials or the test button try at once.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-mysensors/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-mysensors/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/LM1LC3N7/gladys-mysensors/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-mysensors/releases/tag/v0.1.1
